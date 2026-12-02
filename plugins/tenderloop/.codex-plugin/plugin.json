@@ -73,7 +73,7 @@
         "logo": "./assets/icon-512.png"
       },
       "publication": {
-        "release_notes": "Adds separate technical and economic solvency checks, verifies post-offer requested documents against native receipts, and keeps overdue or unassigned requirements, long notices, exact lots, and deadlines visible for follow-up.",
+        "release_notes": "Larger playbook pages, record IDs on catch-up, award and changed lists, and hosted desktop window inspection, X11 controls and batch tab cleanup.",
         "translations": {
           "am": {
             "subtitle": "የጨረታ ማስታወሻዎችዎ እና መዝገብ",
