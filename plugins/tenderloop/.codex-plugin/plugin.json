@@ -1,9 +1,9 @@
 {
   "name": "tenderloop",
-  "version": "0.7.0",
+  "version": "0.7.3",
   "description": "Your tender playbook, deadlines, case records and saved opportunities.",
   "author": {
-    "name": "Sami Halawa Ribas",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com",
     "url": "https://tenderloop.eu"
   },
@@ -24,7 +24,7 @@
     "displayName": "TenderLoop",
     "shortDescription": "Your tender notes and record",
     "longDescription": "Give your assistant your tender task in one sentence. TenderLoop supplies your workspace playbook, case records, deadlines and saved opportunities. Your assistant uses its available execution tools for the requested work and records verified outcomes from the official source.",
-    "developerName": "Agents AI",
+    "developerName": "Agents AI Ltd.",
     "category": "Productivity",
     "capabilities": [
       "Read and update the tender instructions saved in your connected workspace",
@@ -51,7 +51,7 @@
         "displayName": "TenderLoop",
         "shortDescription": "Your tender notes and record",
         "longDescription": "Give your assistant your tender task in one sentence. TenderLoop supplies your workspace playbook, case records, deadlines and saved opportunities. Your assistant uses its available execution tools for the requested work and records verified outcomes from the official source.",
-        "developerName": "Agents AI",
+        "developerName": "Agents AI Ltd.",
         "category": "Productivity",
         "capabilities": [
           "Read and update the tender instructions saved in your connected workspace",
@@ -75,13 +75,257 @@
       "publication": {
         "release_notes": "Adds separate technical and economic solvency checks, verifies post-offer requested documents against native receipts, and keeps overdue or unassigned requirements, long notices, exact lots, and deadlines visible for follow-up.",
         "translations": {
+          "am": {
+            "subtitle": "የጨረታ ማስታወሻዎችዎ እና መዝገብ",
+            "description": "ለረዳትዎ የጨረታ ስራዎን በአንድ ዓረፍተ ነገር ይስጡት። TenderLoop የስራ ቦታ መመሪያዎን፣ የጉዳይ መዝገቦችን፣ የመጨረሻ ቀኖችን እና የተቀመጡ እድሎችን ያቀርባል። ረዳትዎ ለተጠየቀው ስራ ያሉትን መሳሪያዎች ይጠቀማል እና ከኦፊሴላዊ ምንጭ የተረጋገጡ ውጤቶችን ይመዘግባል።"
+          },
+          "ar": {
+            "subtitle": "ملاحظاتك وسجلك للمناقصات",
+            "description": "اطلب من مساعدك مهمة المناقصة في جملة واحدة. يوفّر TenderLoop دليل العمل وسجلات القضايا والمواعيد النهائية والفرص المحفوظة في مساحة عملك. يستخدم المساعد أدوات التنفيذ المتاحة لديه لإنجاز العمل المطلوب وتوثيق النتائج المؤكدة من المصدر الرسمي."
+          },
+          "bg-BG": {
+            "subtitle": "Вашите бележки и регистър",
+            "description": "Възложете задачата си за обществена поръчка на асистента с едно изречение. TenderLoop предоставя наръчника, досиетата, сроковете и запазените възможности на вашето работно пространство. Асистентът използва наличните си инструменти за изпълнение и записва проверените резултати от официалния източник."
+          },
+          "bn-BD": {
+            "subtitle": "আপনার টেন্ডার নোট ও রেকর্ড",
+            "description": "আপনার সহকারীকে এক বাক্যে টেন্ডারের কাজ দিন। TenderLoop আপনার ওয়ার্কস্পেসের প্লেবুক, কেস রেকর্ড, সময়সীমা ও সংরক্ষিত সুযোগগুলো সরবরাহ করে। সহকারী অনুরোধ করা কাজের জন্য উপলব্ধ টুল ব্যবহার করে এবং অফিসিয়াল উৎস থেকে যাচাইকৃত ফলাফল নথিভুক্ত করে।"
+          },
+          "bs-BA": {
+            "subtitle": "Vaše bilješke i evidencija",
+            "description": "Zadajte svom asistentu zadatak za tender u jednoj rečenici. TenderLoop obezbjeđuje priručnik vašeg radnog prostora, evidenciju predmeta, rokove i sačuvane prilike. Asistent koristi dostupne alate za traženi posao i bilježi provjerene ishode iz zvaničnog izvora."
+          },
+          "ca-ES": {
+            "subtitle": "Les teves notes i el registre",
+            "description": "Demana al teu assistent la tasca de licitació en una frase. TenderLoop aporta la guia de treball, els expedients, els terminis i les oportunitats desades del teu espai. L'assistent utilitza les eines disponibles per fer la feina sol·licitada i registra els resultats verificats a la font oficial."
+          },
+          "cs-CZ": {
+            "subtitle": "Vaše poznámky a evidence",
+            "description": "Zadejte svému asistentovi úkol k veřejné zakázce jednou větou. TenderLoop dodá váš pracovní manuál, záznamy případů, termíny i uložené příležitosti. Asistent využije dostupné nástroje pro zadanou práci a zaznamená ověřené výsledky z oficiálního zdroje."
+          },
+          "da-DK": {
+            "subtitle": "Dine udbudsnoter og journal",
+            "description": "Giv din assistent din udbudsopgave i én sætning. TenderLoop leverer dit arbejdsområdes drejebog, sagsregistreringer, frister og gemte muligheder. Assistenten bruger sine tilgængelige værktøjer til det ønskede arbejde og registrerer bekræftede resultater fra den officielle kilde."
+          },
+          "de-DE": {
+            "subtitle": "Ihre Notizen und Unterlagen",
+            "description": "Geben Sie Ihrem Assistenten Ihre Ausschreibungsaufgabe in einem Satz. TenderLoop liefert das Playbook, die Fallakten, Fristen und gespeicherten Chancen Ihres Arbeitsbereichs. Ihr Assistent nutzt seine verfügbaren Werkzeuge für die gewünschte Arbeit und protokolliert geprüfte Ergebnisse aus der offiziellen Quelle."
+          },
+          "el-GR": {
+            "subtitle": "Οι σημειώσεις και το αρχείο",
+            "description": "Δώστε στον βοηθό σας την εργασία διαγωνισμού σε μία πρόταση. Το TenderLoop παρέχει τον οδηγό, τα αρχεία υποθέσεων, τις προθεσμίες και τις αποθηκευμένες ευκαιρίες του χώρου εργασίας σας. Ο βοηθός χρησιμοποιεί τα διαθέσιμα εργαλεία εκτέλεσης και καταγράφει επαληθευμένα αποτελέσματα από την επίσημη πηγή."
+          },
+          "es-419": {
+            "subtitle": "Tus notas y tu registro",
+            "description": "Pídele a tu asistente la tarea de licitación en una sola frase. TenderLoop aporta el manual de trabajo, los expedientes, los plazos y las oportunidades guardadas de tu espacio. Tu asistente usa sus herramientas disponibles para realizar el trabajo solicitado y registra resultados verificados desde la fuente oficial."
+          },
           "es-ES": {
             "subtitle": "Tus notas y tu registro",
             "description": "Pide a tu asistente la tarea en una frase. TenderLoop aporta el playbook, los expedientes, los plazos y las oportunidades de tu espacio. El asistente usa sus herramientas disponibles para realizar el trabajo solicitado y registrar resultados verificados en la fuente oficial."
           },
+          "et-EE": {
+            "subtitle": "Sinu hankemärkmed ja register",
+            "description": "Anna oma assistendile hankeülesanne ühe lausega. TenderLoop pakub sinu töölaua käsiraamatut, toimikuid, tähtaegu ja salvestatud võimalusi. Assistent kasutab soovitud töö tegemiseks olemasolevaid tööriistu ning salvestab ametlikust allikast kinnitatud tulemused."
+          },
+          "fi-FI": {
+            "subtitle": "Tarjousmuistiinpanot ja loki",
+            "description": "Anna avustajallesi tarjouskilpailutehtävä yhdellä lauseella. TenderLoop toimittaa työtilasi pelikirjan, tapausmerkinnät, määräajat ja tallennetut mahdollisuudet. Avustaja käyttää käytettävissään olevia työkaluja pyydettyyn työhön ja kirjaa virallisesta lähteestä varmistetut tulokset."
+          },
+          "fr-CA": {
+            "subtitle": "Vos notes et votre registre",
+            "description": "Confiez votre tâche d'appel d'offres à votre assistant en une phrase. TenderLoop fournit le guide, les dossiers, les échéances et les occasions enregistrées de votre espace. Votre assistant utilise ses outils disponibles pour effectuer le travail demandé et consigne les résultats vérifiés à la source officielle."
+          },
           "fr-FR": {
             "subtitle": "Vos notes et votre registre",
             "description": "Confiez une tâche à votre assistant en une phrase. TenderLoop fournit le guide, les dossiers, les échéances et les opportunités de votre espace. L’assistant utilise ses outils disponibles pour réaliser la tâche demandée et consigner les résultats vérifiés à la source officielle."
+          },
+          "gu-IN": {
+            "subtitle": "તમારા ટેન્ડર નોટ્સ અને રેકોર્ડ",
+            "description": "તમારા સહાયકને એક વાક્યમાં ટેન્ડરનું કામ આપો. TenderLoop તમારા વર્કસ્પેસની પ્લેબુક, કેસ રેકોર્ડ, સમયમર્યાદા અને સાચવેલી તકો પૂરી પાડે છે. તમારો સહાયક વિનંતી કરેલા કામ માટે ઉપલબ્ધ સાધનો વાપરે છે અને સત્તાવાર સ્રોત પરથી ચકાસાયેલા પરિણામો નોંધે છે."
+          },
+          "hi-IN": {
+            "subtitle": "आपके टेंडर नोट्स और रिकॉर्ड",
+            "description": "अपने सहायक को एक वाक्य में टेंडर का काम सौंपें। TenderLoop आपके वर्कस्पेस की प्लेबुक, केस रिकॉर्ड, समयसीमा और सेव किए गए अवसर उपलब्ध कराता है। आपका सहायक मांगे गए कार्य के लिए उपलब्ध टूल का उपयोग करता है और आधिकारिक स्रोत से सत्यापित परिणाम दर्ज करता है।"
+          },
+          "hr-HR": {
+            "subtitle": "Vaše bilješke i evidencija",
+            "description": "Zadajte svom asistentu zadatak za javnu nabavu u jednoj rečenici. TenderLoop donosi priručnik radnog prostora, zapise predmeta, rokove i spremljene prilike. Asistent koristi dostupne alate za traženi posao i bilježi provjerene ishode iz službenog izvora."
+          },
+          "hu-HU": {
+            "subtitle": "Közbeszerzési jegyzet és napló",
+            "description": "Adja meg asszisztensének a közbeszerzési feladatot egyetlen mondatban. A TenderLoop biztosítja a munkaterület kézikönyvét, az ügyiratokat, a határidőket és a mentett lehetőségeket. Asszisztense a rendelkezésre álló eszközeivel elvégzi a kért munkát, és rögzíti a hivatalos forrásból ellenőrzött eredményeket."
+          },
+          "hy-AM": {
+            "subtitle": "Տենդերի նշումներ և գրանցում",
+            "description": "Տվեք ձեր օգնականին մրցույթի առաջադրանքը մեկ նախադասությամբ։ TenderLoop-ը տրամադրում է ձեր աշխատանքային տարածքի ուղեցույցը, գործերի գրանցումները, վերջնաժամկետները և պահպանված հնարավորությունները։ Օգնականն օգտագործում է առկա գործիքները և գրանցում պաշտոնական աղբյուրից ստուգված արդյունքները։"
+          },
+          "id-ID": {
+            "subtitle": "Catatan dan arsip tender Anda",
+            "description": "Berikan tugas tender kepada asisten Anda dalam satu kalimat. TenderLoop menyediakan buku panduan ruang kerja, catatan kasus, tenggat waktu, dan peluang tersimpan Anda. Asisten menggunakan alat eksekusi yang tersedia untuk pekerjaan yang diminta dan mencatat hasil terverifikasi dari sumber resmi."
+          },
+          "is-IS": {
+            "subtitle": "Útboðsglósur og skráning þín",
+            "description": "Gefðu aðstoðarmanninum útboðsverkefnið þitt í einni setningu. TenderLoop útvegar handbók vinnusvæðisins, málaskrár, skilafresti og vistaða möguleika. Aðstoðarmaðurinn notar tiltæk verkfæri sín í umbeðið verk og skráir staðfestar niðurstöður frá opinberum heimildum."
+          },
+          "it-IT": {
+            "subtitle": "Note e registro delle gare",
+            "description": "Assegna al tuo assistente il compito sulla gara in una sola frase. TenderLoop fornisce il manuale operativo, i fascicoli, le scadenze e le opportunità salvate del tuo spazio. L'assistente usa gli strumenti disponibili per svolgere il lavoro richiesto e registra gli esiti verificati dalla fonte ufficiale."
+          },
+          "ja-JP": {
+            "subtitle": "入札メモと進行記録",
+            "description": "アシスタントに入札業務を一言で指示できます。TenderLoop はワークスペースのプレイブック、案件記録、締切、保存済みの案件機会を提供します。アシスタントは利用可能な実行ツールで依頼された作業を進め、公式ソースで確認済みの結果を記録します。"
+          },
+          "ka-GE": {
+            "subtitle": "ტენდერის ჩანაწერები და რეესტრი",
+            "description": "დაავალეთ ასისტენტს ტენდერის ამოცანა ერთი წინადადებით. TenderLoop გაწვდით სამუშაო სივრცის სახელმძღვანელოს, საქმეების ჩანაწერებს, ვადებსა და შენახულ შესაძლებლობებს. ასისტენტი იყენებს ხელმისაწვდომ ინსტრუმენტებს და ოფიციალური წყაროდან დამოწმებულ შედეგებს ინახავს."
+          },
+          "kk": {
+            "subtitle": "Тендер жазбалары мен тізілімі",
+            "description": "Көмекшіңізге тендер тапсырмасын бір сөйлеммен беріңіз. TenderLoop жұмыс кеңістігіңіздің нұсқаулығын, істер жазбасын, мерзімдер мен сақталған мүмкіндіктерді ұсынады. Көмекші сұралған жұмысты қолжетімді құралдармен орындап, ресми көзден расталған нәтижелерді тіркейді."
+          },
+          "kn-IN": {
+            "subtitle": "ಟೆಂಡರ್ ಟಿಪ್ಪಣಿ ಮತ್ತು ದಾಖಲೆ",
+            "description": "ನಿಮ್ಮ ಸಹಾಯಕರಿಗೆ ಟೆಂಡರ್ ಕೆಲಸವನ್ನು ಒಂದೇ ವಾಕ್ಯದಲ್ಲಿ ನೀಡಿ. TenderLoop ನಿಮ್ಮ ವರ್ಕ್‌ಸ್ಪೇಸ್‌ನ ಪ್ಲೇಬುಕ್, ಪ್ರಕರಣ ದಾಖಲೆಗಳು, ಗಡುವುಗಳು ಮತ್ತು ಉಳಿಸಿದ ಅವಕಾಶಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ. ಸಹಾಯಕರು ಲಭ್ಯವಿರುವ ಸಾಧನಗಳಿಂದ ಕೇಳಿದ ಕೆಲಸವನ್ನು ಮಾಡಿ ಅಧಿಕೃತ ಮೂಲದಿಂದ ದೃಢೀಕರಿಸಿದ ಫಲಿತಾಂಶಗಳನ್ನು ದಾಖಲಿಸುತ್ತಾರೆ."
+          },
+          "ko-KR": {
+            "subtitle": "입찰 메모와 진행 기록",
+            "description": "어시스턴트에게 입찰 업무를 한 문장으로 지시하세요. TenderLoop은 워크스페이스의 플레이북, 안건 기록, 마감일, 저장된 입찰 기회를 제공합니다. 어시스턴트는 사용 가능한 도구로 요청된 작업을 처리하고 공식 출처에서 확인된 결과를 기록합니다."
+          },
+          "lt-LT": {
+            "subtitle": "Pirkimų užrašai ir registras",
+            "description": "Paveskite asistentui viešojo pirkimo užduotį vienu sakiniu. TenderLoop pateikia jūsų darbo srities vadovą, bylų įrašus, terminus ir išsaugotas galimybes. Asistentas atlieka užduotį turimais įrankiais ir užfiksuoja oficialiame šaltinyje patvirtintus rezultatus."
+          },
+          "lv-LV": {
+            "subtitle": "Jūsu piezīmes un reģistrs",
+            "description": "Uzdodiet asistentam iepirkuma uzdevumu vienā teikumā. TenderLoop nodrošina jūsu darbvietas rokasgrāmatu, lietu ierakstus, termiņus un saglabātās iespējas. Asistents izmanto pieejamos rīkus prasītajam darbam un reģistrē oficiālajā avotā pārbaudītos rezultātus."
+          },
+          "mk-MK": {
+            "subtitle": "Ваши белешки и евиденција",
+            "description": "Зададете му ја на асистентот тендерската задача во една реченица. TenderLoop ги обезбедува прирачникот, евиденцијата на предмети, роковите и зачуваните можности од вашиот работен простор. Асистентот ги користи достапните алатки за бараната работа и ги бележи проверените резултати од официјалниот извор."
+          },
+          "ml-IN": {
+            "subtitle": "ടെൻഡർ കുറിപ്പുകളും രേഖയും",
+            "description": "നിങ്ങളുടെ അസിസ്റ്റന്റിന് ടെൻഡർ ചുമതല ഒറ്റ വാചകത്തിൽ നൽകുക. TenderLoop നിങ്ങളുടെ വർക്ക്‌സ്‌പേസിലെ പ്ലേബുക്ക്, കേസ് രേഖകൾ, സമയപരിധി, സംരക്ഷിച്ച അവസരങ്ങൾ എന്നിവ നൽകുന്നു. അസിസ്റ്റന്റ് ലഭ്യമായ ടൂളുകൾ ഉപയോഗിച്ച് ജോലി ചെയ്യുകയും ഔദ്യോഗിക ഉറവിടത്തിൽ നിന്ന് സ്ഥിരീകരിച്ച ഫലങ്ങൾ രേഖപ്പെടുത്തുകയും ചെയ്യുന്നു."
+          },
+          "mn-MN": {
+            "subtitle": "Тендерийн тэмдэглэл ба бүртгэл",
+            "description": "Туслахдаа тендерийн даалгавраа ганц өгүүлбэрээр өгөөрэй. TenderLoop нь ажлын талбарын гарын авлага, хэргийн бүртгэл, эцсийн хугацаа, хадгалсан боломжуудыг нийлүүлнэ. Туслах нь боломжит хэрэгслээрээ даалгаврыг гүйцэтгэж, албан ёсны эх сурвалжаас баталгаажсан үр дүнг бүртгэнэ."
+          },
+          "mr-IN": {
+            "subtitle": "तुमच्या निविदा नोंदी व रेकॉर्ड",
+            "description": "तुमच्या सहाय्यकाला एका वाक्यात निविदा काम द्या. TenderLoop तुमच्या वर्कस्पेसचे प्लेबुक, केस रेकॉर्ड, अंतिम मुदती आणि जतन केलेल्या संधी पुरवते. सहाय्यक उपलब्ध साधनांचा वापर करून काम करतो आणि अधिकृत स्रोतावरून पडताळलेले परिणाम नोंदवतो."
+          },
+          "ms-MY": {
+            "subtitle": "Nota dan rekod tender anda",
+            "description": "Berikan tugasan tender kepada pembantu anda dalam satu ayat. TenderLoop membekalkan buku panduan ruang kerja, rekod kes, tarikh akhir dan peluang tersimpan anda. Pembantu menggunakan alat yang tersedia untuk kerja diminta dan merekodkan hasil yang disahkan daripada sumber rasmi."
+          },
+          "my-MM": {
+            "subtitle": "သင့်တင်ဒါမှတ်စုနှင့် မှတ်တမ်း",
+            "description": "သင့်လက်ထောက်အား တင်ဒါလုပ်ငန်းကို စာကြောင်းတစ်ကြောင်းတည်းဖြင့် ခိုင်းစေပါ။ TenderLoop သည် သင့်အလုပ်ခွင်လမ်းညွှန်၊ အမှုတွဲမှတ်တမ်း၊ နောက်ဆုံးရက်နှင့် သိမ်းဆည်းထားသော အခွင့်အလမ်းများကို ပေးပို့သည်။ လက်ထောက်သည် ရရှိနိုင်သောကိရိယာများဖြင့် လုပ်ဆောင်ပြီး တရားဝင်ရင်းမြစ်မှ အတည်ပြုရလဒ်များကို မှတ်တမ်းတင်သည်။"
+          },
+          "nb-NO": {
+            "subtitle": "Dine anbudsnotater og journal",
+            "description": "Gi assistenten din anbudsoppgaven i én setning. TenderLoop leverer arbeidsområdets dreiebok, saksoppføringer, frister og lagrede muligheter. Assistenten bruker tilgjengelige verktøy for det ønskede arbeidet og registrerer bekreftede resultater fra den offisielle kilden."
+          },
+          "nl-NL": {
+            "subtitle": "Je aanbestedingsnotities",
+            "description": "Geef je assistent je aanbestedingstaak in één zin. TenderLoop levert het draaiboek, de dossiergegevens, deadlines en opgeslagen kansen van je werkruimte. Je assistent gebruikt de beschikbare uitvoeringstools voor het gevraagde werk en legt geverifieerde resultaten uit de officiële bron vast."
+          },
+          "pa": {
+            "subtitle": "ਤੁਹਾਡੇ ਟੈਂਡਰ ਨੋਟਸ ਤੇ ਰਿਕਾਰਡ",
+            "description": "ਆਪਣੇ ਸਹਾਇਕ ਨੂੰ ਇੱਕ ਵਾਕ ਵਿੱਚ ਟੈਂਡਰ ਦਾ ਕੰਮ ਦਿਓ। TenderLoop ਤੁਹਾਡੇ ਵਰਕਸਪੇਸ ਦੀ ਪਲੇਬੁੱਕ, ਕੇਸ ਰਿਕਾਰਡ, ਆਖ਼ਰੀ ਮਿਤੀਆਂ ਅਤੇ ਸੇਵ ਕੀਤੇ ਮੌਕੇ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ। ਤੁਹਾਡਾ ਸਹਾਇਕ ਮੰਗੇ ਗਏ ਕੰਮ ਲਈ ਉਪਲਬਧ ਟੂਲ ਵਰਤਦਾ ਹੈ ਅਤੇ ਅਧਿਕਾਰਤ ਸਰੋਤ ਤੋਂ ਪੁਸ਼ਟੀ ਕੀਤੇ ਨਤੀਜੇ ਦਰਜ ਕਰਦਾ ਹੈ।"
+          },
+          "pl-PL": {
+            "subtitle": "Twoje notatki i rejestr spraw",
+            "description": "Zleć asystentowi zadanie przetargowe w jednym zdaniu. TenderLoop dostarcza podręcznik przestrzeni roboczej, akta spraw, terminy i zapisane okazje. Asystent wykorzystuje dostępne narzędzia do wykonania pracy i zapisuje zweryfikowane wyniki z oficjalnego źródła."
+          },
+          "pt-BR": {
+            "subtitle": "Suas notas e registros",
+            "description": "Passe sua tarefa de licitação ao assistente em uma frase. O TenderLoop fornece o manual do seu espaço de trabalho, registros de processos, prazos e oportunidades salvas. Seu assistente usa as ferramentas disponíveis para executar o trabalho pedido e registra resultados verificados na fonte oficial."
+          },
+          "pt-PT": {
+            "subtitle": "As suas notas e registo",
+            "description": "Dê ao seu assistente a tarefa do concurso numa frase. O TenderLoop fornece o manual da área de trabalho, registos de processos, prazos e oportunidades guardadas. O assistente utiliza as ferramentas disponíveis para o trabalho pedido e regista resultados verificados na fonte oficial."
+          },
+          "ro-RO": {
+            "subtitle": "Notele și registrul tău",
+            "description": "Dă-i asistentului sarcina de licitație într-o singură propoziție. TenderLoop oferă ghidul spațiului de lucru, evidența dosarelor, termenele și oportunitățile salvate. Asistentul folosește instrumentele disponibile pentru munca cerută și înregistrează rezultatele verificate din sursa oficială."
+          },
+          "ru-RU": {
+            "subtitle": "Ваши заметки и реестр тендеров",
+            "description": "Поставьте ассистенту тендерную задачу одной фразой. TenderLoop предоставляет регламент рабочего пространства, карточки дел, сроки и сохранённые возможности. Ассистент использует доступные инструменты для выполнения работы и фиксирует подтверждённые результаты из официального источника."
+          },
+          "sk-SK": {
+            "subtitle": "Vaše poznámky a evidencia",
+            "description": "Zadajte svojmu asistentovi úlohu k verejnému obstarávaniu jednou vetou. TenderLoop dodá váš pracovný manuál, záznamy prípadov, termíny a uložené príležitosti. Asistent použije dostupné nástroje na požadovanú prácu a zapíše overené výsledky z oficiálneho zdroja."
+          },
+          "sl-SI": {
+            "subtitle": "Vaši zapiski in evidenca",
+            "description": "Dajte svojemu pomočniku razpisno nalogo v enem stavku. TenderLoop zagotavlja priročnik delovnega prostora, zapise primerov, roke in shranjene priložnosti. Pomočnik uporabi razpoložljiva orodja za zahtevano delo in zabeleži preverjene izide iz uradnega vira."
+          },
+          "so-SO": {
+            "subtitle": "Qoraalladaada & diiwaankaaga",
+            "description": "Kaaliyahaaga hal jumlad ugu sheeg hawsha qandaraaska. TenderLoop wuxuu bixiyaa buug-tilmaameedka goobta shaqada, diiwaanka kiisaska, waqtiyada kama dambaysta ah iyo fursadaha kaydsan. Kaaliyuhu wuxuu adeegsadaa qalabkiisa si uu u qabto shaqada la codsaday una diiwaangeliyo natiijooyinka laga xaqiijiyay isha rasmiga ah."
+          },
+          "sq-AL": {
+            "subtitle": "Shënimet dhe regjistri yt",
+            "description": "Jepi asistentit detyrën e tenderit me një fjali. TenderLoop ofron udhëzuesin e hapësirës së punës, regjistrat e çështjeve, afatet dhe mundësitë e ruajtura. Asistenti përdor mjetet e disponueshme për punën e kërkuar dhe regjistron rezultatet e verifikuara nga burimi zyrtar."
+          },
+          "sr-RS": {
+            "subtitle": "Ваше белешке и евиденција",
+            "description": "Задајте асистенту тендерски задатак у једној реченици. TenderLoop обезбеђује приручник радног простора, евиденцију предмета, рокове и сачуване прилике. Асистент користи расположиве алате за тражени посао и бележи проверене исходе из званичног извора."
+          },
+          "sv-SE": {
+            "subtitle": "Dina upphandlingsnotiser",
+            "description": "Ge din assistent ditt upphandlingsuppdrag i en mening. TenderLoop tillhandahåller arbetsytans handbok, ärendeposter, tidsfrister och sparade möjligheter. Assistenten använder tillgängliga verktyg för det begärda arbetet och registrerar verifierade resultat från den officiella källan."
+          },
+          "sw-TZ": {
+            "subtitle": "Vidokezo na rekodi za zabuni",
+            "description": "Mpe msaidizi wako jukumu la zabuni kwa sentensi moja. TenderLoop hutoa mwongozo wa nafasi ya kazi, kumbukumbu za kesi, tarehe za mwisho na fursa zilizohifadhiwa. Msaidizi hutumia zana zake zilizopo kwa kazi iliyoombwa na kurekodi matokeo yaliyothibitishwa kutoka chanzo rasmi."
+          },
+          "ta-IN": {
+            "subtitle": "டெண்டர் குறிப்பும் பதிவும்",
+            "description": "உங்கள் உதவியாளருக்கு டெண்டர் பணியை ஒரே வாக்கியத்தில் சொல்லுங்கள். TenderLoop உங்கள் பணியிட வழிகாட்டி, வழக்குப் பதிவுகள், காலக்கெடுகள் மற்றும் சேமித்த வாய்ப்புகளை வழங்குகிறது. கேட்ட வேலைக்காக கிடைக்கும் கருவிகளைப் பயன்படுத்தி, அதிகாரப்பூர்வ மூலத்திலிருந்து சரிபார்க்கப்பட்ட முடிவுகளை உதவியாளர் பதிவு செய்கிறது."
+          },
+          "te-IN": {
+            "subtitle": "మీ టెండర్ నోట్స్, రికార్డు",
+            "description": "మీ అసిస్టెంట్‌కు టెండర్ పనిని ఒక్క వాక్యంలో ఇవ్వండి. TenderLoop మీ వర్క్‌స్పేస్ ప్లేబుక్, కేసు రికార్డులు, గడువులు మరియు సేవ్ చేసిన అవకాశాలను అందిస్తుంది. అడిగిన పని కోసం అందుబాటులో ఉన్న సాధనాలను ఉపయోగించి అధికారిక మూలం నుండి ధృవీకరించిన ఫలితాలను అసిస్టెంట్ నమోదు చేస్తుంది."
+          },
+          "th-TH": {
+            "subtitle": "บันทึกและทะเบียนงานประมูล",
+            "description": "สั่งงานประกวดราคากับผู้ช่วยของคุณในประโยคเดียว TenderLoop จะดึงคู่มือการทำงาน บันทึกเคส กำหนดส่ง และโอกาสที่บันทึกไว้จากพื้นที่ทำงานของคุณ ผู้ช่วยจะใช้เครื่องมือที่มีอยู่ดำเนินงานตามคำขอและบันทึกผลลัพธ์ที่ยืนยันจากแหล่งข้อมูลทางการ"
+          },
+          "tl": {
+            "subtitle": "Mga tala at rekord ng tender",
+            "description": "Ibigay sa iyong assistant ang gawain sa tender sa isang pangungusap. Ibinibigay ng TenderLoop ang playbook ng workspace, mga tala ng kaso, takdang petsa, at mga naka-save na oportunidad. Ginagamit ng assistant ang mga magagamit na tool para sa hiniling na trabaho at itinatala ang napatunayang resulta mula sa opisyal na pinagmulan."
+          },
+          "tr-TR": {
+            "subtitle": "İhale notlarınız ve kaydınız",
+            "description": "Asistanınıza ihale görevinizi tek bir cümleyle verin. TenderLoop çalışma alanınızdaki rehberi, dosya kayıtlarını, son tarihleri ve kayıtlı fırsatları sağlar. Asistanınız istenen iş için mevcut araçlarını kullanır ve resmi kaynaktan doğrulanan sonuçları kaydeder."
+          },
+          "uk-UA": {
+            "subtitle": "Ваші нотатки й реєстр тендерів",
+            "description": "Дайте асистенту тендерне завдання одним реченням. TenderLoop надає регламент робочого простору, картки справ, дедлайни та збережені можливості. Асистент використовує доступні інструменти для виконання роботи й фіксує перевірені результати з офіційного джерела."
+          },
+          "ur": {
+            "subtitle": "آپ کے ٹینڈر نوٹس اور ریکارڈ",
+            "description": "اپنے اسسٹنٹ کو ایک جملے میں ٹینڈر کا کام دیں۔ TenderLoop آپ کے ورک اسپیس کی پلے بک، کیس ریکارڈز، آخری تاریخیں اور محفوظ مواقع فراہم کرتا ہے۔ آپ کا اسسٹنٹ مطلوبہ کام کے لیے دستیاب ٹولز استعمال کرتا ہے اور سرکاری ماخذ سے تصدیق شدہ نتائج درج کرتا ہے۔"
+          },
+          "vi-VN": {
+            "subtitle": "Ghi chú và hồ sơ đấu thầu",
+            "description": "Giao nhiệm vụ đấu thầu cho trợ lý của bạn chỉ trong một câu. TenderLoop cung cấp sổ tay không gian làm việc, hồ sơ vụ việc, hạn chót và các cơ hội đã lưu. Trợ lý sử dụng các công cụ thực thi sẵn có cho công việc được yêu cầu và ghi lại kết quả đã xác minh từ nguồn chính thức."
+          },
+          "zh-CN": {
+            "subtitle": "您的招标笔记与记录",
+            "description": "用一句话把招标任务交给助手。TenderLoop 提供工作区的操作手册、案件记录、截止日期和已保存的商机。助手会使用可用工具完成所请求的工作，并记录经官方来源核实的办理结果。"
+          },
+          "zh-HK": {
+            "subtitle": "你的招標筆記與紀錄",
+            "description": "用一句說話將招標任務交給助手。TenderLoop 會提供你工作區嘅操作手冊、個案紀錄、截止日期同已儲存嘅商機。助手會運用可用工具處理所要求嘅工作，並記錄經官方來源核實嘅結果。"
+          },
+          "zh-TW": {
+            "subtitle": "你的招標筆記與紀錄",
+            "description": "用一句話將招標任務交給助手。TenderLoop 會提供工作區的操作手冊、案件紀錄、截止日期與已儲存的商機。助手會使用可用工具完成所請求的工作，並記錄經官方來源核實的結果。"
           }
         }
       },

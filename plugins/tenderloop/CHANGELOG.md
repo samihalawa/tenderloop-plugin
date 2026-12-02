@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.7.3
+
+- Raises `playbook` default page size to `16000` characters (`24000` maximum) on MCP and REST, cutting full-playbook reads from ~15–18 calls down to 3–4 calls while keeping `<=4000` callers bounded under 8 KB.
+- Includes `record_id` on `today` `catchups`, `awards`, and `changed` rows so `tracker_take` can claim them directly without an extra `tracker_list` lookup.
+- Adds batch/duplicate/all tab cleanup to `POST /agent/close` and X11 desktop visibility/control (`GET /agent/desktop/windows`, `GET /agent/desktop/shot` PNG, `POST /agent/desktop/act`) on the hosted desktop for JNLP/OpenWebStart/PLYCA/Madrid Licit@ workflows.
+
+## 0.7.2
+
+- Reconcile a previously filed opportunity through a recorded same-platform case alias, with an exact un-lotted bid, its logged receipt and the current opportunity revision.
+- Count news entries without sorting them when reading a different queue section.
+- Align the bundled instructions and installation guide with workspace-specific Git packs, the hosted desktop, bid holds and receipt-first recovery.
+
+## 0.7.1
+
+- Aligns `server.json`, `apps/admin/src/services/oauth.ts` (`SERVER_VERSION`), `mcp/server.mjs`, and `mcp/http.mjs` fallback versions with the `0.7.1` release (including all 63 OpenAI-supported locale translations).
+- Enriches `tracker_log` `TRACKER_HTTP_400` errors on missing `filed_at`/`receipt` by looking up existing `(id, platform, lot, status)` records for the case so callers see the exact `lot` string and `tracker_get` hint instead of hitting silent insert mode.
+- Syncs `opportunity_close` `quote` and `quote_source` schema with `mcp-tools.json`.
+- Updates `skills/tenderloop/SKILL.md` with W3 operational learnings: `today()` bounded overview vs `today(section=...)` pagination, `tracker_get` exact `lot` lookup before `tracker_log`, `requirement_owed` + `next_actor="buyer"` coercion to `needs_routing`, PLACSP canonical `deeplink:detalle_licitacion&idEvl=<id>`, DEHú `/api/v1/realized_notifications/{sentReference}/document` (`content` / `documentLink`), AOC/e-NOTUM cert-stall 2-minute pivot, `OP_VAULT_ID` + `op --format=json`, and isolated `git worktree` / sparse clone workflow for `licitaciones-packs`.
+
 ## 0.7.0
 
 - Replaces Google Drive and ambiguous `pack_url` links with Git-only `documents_repo` (`samihalawa/licitaciones-packs`) on workspaces and repo-relative `pack_path` on bids and opportunities, computing `pack_url` directly from the workspace repository.
