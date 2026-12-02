@@ -29,7 +29,7 @@ For e-marchespublics.com (Dematis), use the [account reconciliation guide](skill
 
 | Tool | What it does |
 |---|---|
-| `playbook` / `playbook_save` | Start with `playbook` and `limit: 4000`. Continue from `next_offset` with the same `part` and `expected_version`. Save updates as prose. |
+| `playbook` / `playbook_save` | Start with `playbook({part: "rules", limit: 24000})` on the hosted connector. Use the client’s advertised limit if smaller. Continue from `next_offset` with the same `part` and `expected_version`. Save updates as prose. |
 | `chrome_pair` | Pair the Chrome extension through the signed-in OAuth connector. |
 | `get_profile` | The workspace's name, bidder identity and canonical Git repository for tender documents. |
 | `today` | Work totals and previews with `pagination` for each section. Continue sections in scope using `next_offset`. `section: changed` lists changed cases. Pass the returned `since` on each continuation. `section: news` lists log entries. |
