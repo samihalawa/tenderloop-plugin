@@ -15,6 +15,8 @@ The bundled skill contains the execution and whole-task review workflow directly
 The server is `https://tenderloop.eu/mcp` (OAuth: sign in or create an account in the browser window that opens, then choose your workspace).
 
 - Claude Code: `/plugin marketplace add samihalawa/tenderloop-plugin` then `/plugin install tenderloop@tenderloop`, or only the server: `claude mcp add --transport http tenderloop https://tenderloop.eu/mcp`.
+
+The connector-only install provides the workspace tools and saved playbook. To run a tender workflow from that client, load the packaged [TenderLoop skill](skills/tenderloop/SKILL.md) as task instructions and use the execution tools available to that client.
 - claude.ai: Settings → Connectors → Add custom connector → `https://tenderloop.eu/mcp`.
 - Codex: `codex mcp add tenderloop --url https://tenderloop.eu/mcp`, then `codex mcp login tenderloop`.
 - ChatGPT: Settings → Connectors (developer mode) → add `https://tenderloop.eu/mcp`.
