@@ -1,6 +1,6 @@
 {
   "name": "tenderloop",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "description": "Your tender playbook, deadlines, case records and saved opportunities.",
   "author": {
     "name": "Agents AI Ltd.",
@@ -73,7 +73,7 @@
         "logo": "./assets/icon-512.png"
       },
       "publication": {
-        "release_notes": "Exhaustive queue pagination, realistic net-cash and guarantee assessment, rank and supplier-panel evidence, buyer follow-up, and separate invoicing setup, order, delivery, invoice and payment states.",
+        "release_notes": "Adds explicit invoicing setup and evidence-backed cash estimate fields without inferring financial readiness from free text.",
         "translations": {
           "am": {
             "subtitle": "የጨረታ ማስታወሻዎችዎ እና መዝገብ",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.5
+
+- Adds structured `invoicing_setup_ready` and nullable `cash_estimate` fields to `tracker_log`, including explicit evidence basis and expected receipt date. No financial readiness is inferred from free text.
+
 ## 0.7.4
 
 - Clarifies exhaustive per-section pagination and the distinct evidence stages for admission, rank, supplier-panel membership, conditional proposal, final award, order, delivery, invoice and payment.
