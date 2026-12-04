@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.4
+
+- Clarifies exhaustive per-section pagination and the distinct evidence stages for admission, rank, supplier-panel membership, conditional proposal, final award, order, delivery, invoice and payment.
+- Routes active ranked, proposed and awarded records without a deadline, next step or catch-up into follow-up work; exposes verified invoicing setup and payment terms in award records.
+- Keeps expired deadlines distinct from verified loss and adds practical net-cash timing and guarantee-capacity checks to the workflow.
+
 ## 0.7.3
 
 - Raises `playbook` default page size to `16000` characters (`24000` maximum) on MCP and REST, cutting full-playbook reads from ~15–18 calls down to 3–4 calls while keeping `<=4000` callers bounded under 8 KB.

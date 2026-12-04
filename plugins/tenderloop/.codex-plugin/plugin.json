@@ -1,6 +1,6 @@
 {
   "name": "tenderloop",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "description": "Your tender playbook, deadlines, case records and saved opportunities.",
   "author": {
     "name": "Agents AI Ltd.",
@@ -73,7 +73,7 @@
         "logo": "./assets/icon-512.png"
       },
       "publication": {
-        "release_notes": "Larger playbook pages, record IDs on catch-up, award and changed lists, and hosted desktop window inspection, X11 controls and batch tab cleanup.",
+        "release_notes": "Exhaustive queue pagination, realistic net-cash and guarantee assessment, rank and supplier-panel evidence, buyer follow-up, and separate invoicing setup, order, delivery, invoice and payment states.",
         "translations": {
           "am": {
             "subtitle": "የጨረታ ማስታወሻዎችዎ እና መዝገብ",
