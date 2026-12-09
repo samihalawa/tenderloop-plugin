@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.6
+
+- Local clients read the TenderLoop tracker token directly from the environment or an owner-only configuration file. File changes take effect on the next request. Hosted OAuth remains available.
+
 ## 0.7.5
 
 - Adds structured `invoicing_setup_ready` and nullable `cash_estimate` fields to `tracker_log`, including explicit evidence basis and expected receipt date. No financial readiness is inferred from free text.

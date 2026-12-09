@@ -1,4 +1,4 @@
-# TenderLoop 0.7.5
+# TenderLoop 0.7.6
 
 TenderLoop gives your assistants one briefing and record for each workspace:
 
@@ -11,6 +11,8 @@ Give your assistant the plugin name and the task: for example, “Use TenderLoop
 The bundled skill contains the execution and whole-task review workflow directly. MCP tool descriptions describe the operations themselves; no separate remote behavioral guide is fetched. The bundled skill calls for native independent review where supported, with equivalent evidence checks where it is unavailable. Only the actual output or official receipt establishes the result.
 
 ## Connect
+
+For local stdio or CLI use, set `TENDERLOOP_TRACKER_TOKEN` or store `trackerToken` in `~/.config/tenderloop/config.json` with owner-only permissions (0600). The client reads the file on each request. Keep credentials outside the plugin directory so reinstalling the plugin preserves access.
 
 The server is `https://tenderloop.eu/mcp` (OAuth: sign in or create an account in the browser window that opens, then choose your workspace).
 
