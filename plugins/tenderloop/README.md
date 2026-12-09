@@ -12,7 +12,7 @@ The bundled skill contains the execution and whole-task review workflow directly
 
 ## Connect
 
-For local stdio or CLI use, set `TENDERLOOP_TRACKER_TOKEN` or store `trackerToken` in `~/.config/tenderloop/config.json` with owner-only permissions (recommended mode 0600). The client reads the file on each request. Keep credentials outside the plugin directory so reinstalling the plugin preserves access.
+For local stdio or CLI use, set `TENDERLOOP_TRACKER_TOKEN` or store `trackerToken` in `~/.config/tenderloop/config.json` with owner-only permissions (recommended mode 0600). When neither TENDERLOOP_TRACKER_TOKEN nor TRACKER_TOKEN is set, the client reads the file on each request. Keep credentials outside the plugin directory so reinstalling the plugin preserves access.
 
 The server is `https://tenderloop.eu/mcp` (OAuth: sign in or create an account in the browser window that opens, then choose your workspace).
 

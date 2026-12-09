@@ -2,7 +2,7 @@
 
 ## 0.7.6
 
-- Local clients read the TenderLoop tracker token directly from the environment or an owner-only configuration file. File changes take effect on the next request. Hosted OAuth remains available.
+- Local clients read the TenderLoop tracker token directly from the environment or an owner-only configuration file. When using file authentication, changes take effect on the next request. Hosted OAuth remains available.
 
 ## 0.7.5
 
