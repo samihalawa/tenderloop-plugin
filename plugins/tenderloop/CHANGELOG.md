@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.8
+
+- Each desktop agent now gets its own key. The first `open` with a new `owner` returns `owner_key` once; the desktop keeps only its SHA-256 digest, so the key survives restarts but cannot be read back. From then on, that owner's tabs, cookies, assigned-account login fill, close and X11 lease answer 403 unless the request carries the key in `X-TenderLoop-Owner-Key`. A second agent can no longer reuse another agent's owner label or act in its tabs, and `close {all}` or `{duplicates}` skips other keyed owners' tabs. Popups opened by an owned tab (matched by CDP opener) belong to the same owner, and `/agent/tabs` hides other keyed owners' tabs (asking for one by `?owner=` needs its key). Tabs opened without an owner stay shared. On upgrade, saved owner labels that have no key are dropped (their tabs become unowned), so nobody can claim an old label to take over tabs they did not open; a missing-tab error lists only tabs the caller may use.
+- `tl-desktop open --owner X` stores the issued key in an owner-only `~/.config/tenderloop/owner-keys.json` and does not print it. Later commands send it when they name `--owner X` or run with `TENDERLOOP_OWNER=X` (needed for tab commands such as `text`, `click` and `batch`); `TENDERLOOP_OWNER_KEY` overrides the stored key. Concurrent first opens are serialized with a file lock so no saved key is lost. If the key cannot be stored, the CLI prints it once with a warning and exits 1 instead of losing it.
+- The X11 desktop (`desktop/shot`, `desktop/act`, JNLP windows) is still one shared screen, coordinated by `desktop/lease`.
+
 ## 0.7.7
 
 - `today` counts `tied` and `negotiation` as near-wins, alongside `awarded`, `proposed_award` and `first_ranked`, and lists them in `award_stage_counts` when present. The brief now previews six near-wins.
