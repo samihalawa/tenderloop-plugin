@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.7
+
+- `today` counts `tied` and `negotiation` as near-wins, alongside `awarded`, `proposed_award` and `first_ranked`, and lists them in `award_stage_counts` when present. The brief now previews six near-wins.
+- Each near-win carries `stale_days` and `recheck_due`. A near-win is due for a recheck when it has no recorded check or was last checked more than 5 days ago.
+- The new `status_checks` section lists filed, admitted or owed cases whose own next step or notes state a win (for example "primera por puntuación" or "alta de acreedor") and have no negation clause. They are not counted as near-wins. Read the result on the portal and record the status it proves. Pliego rules and notes that name another bidder as the best offer do not count. A portal read recorded after the note (`checked_at`) clears the case from the list.
+- Desktop `/agent/cookies` and `tl-desktop cookies` now require `owner`. Reads return only cookies sent to that owner's open tabs, and imports are refused as a whole when any cookie falls outside them, so one owner cannot read or replace another owner's portal sessions.
+- The brief keeps at least two near-wins, two unrecorded wins, one unrouted act and the eight owed acts when it trims to its byte budget, and trims expired deadlines first.
+
 ## 0.7.6
 
 - Local clients read the TenderLoop tracker token directly from the environment or an owner-only configuration file. When using file authentication, changes take effect on the next request. Hosted OAuth remains available.
