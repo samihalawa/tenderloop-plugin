@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.10
+
+- Groups queued risk review work into `review_batches` by platform and IDs.
+- Binds consequential reviews to the exact action and actor; action holds stay scoped, and monitoring never authorizes an action.
+- Updates the bundled main and post-offer review skills to use the exact returned reviewer prompt, with a separate `self_check` fallback.
+
 ## 0.7.9
 
 - Adds `risk_review` for queued, checked and recorded independent reviews. Clear reviews gate consequential actions on filed bids and declared opportunity submissions; factual logging remains available.

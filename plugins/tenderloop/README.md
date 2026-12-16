@@ -1,4 +1,4 @@
-# TenderLoop 0.7.9
+# TenderLoop 0.7.10
 
 TenderLoop gives your assistants one briefing and record for each workspace:
 
@@ -39,7 +39,7 @@ For e-marchespublics.com (Dematis), use the [account reconciliation guide](skill
 | `today` | Work totals and previews with `pagination` for each section. Continue sections in scope using `next_offset`. `section: changed` lists changed cases. Pass the returned `since` on each continuation. `section: news` lists log entries. |
 | `tracker_list` / `tracker_get` | Page the workspace ledger or read one case, its history and portal details. Check the portal for current status. |
 | `tracker_take` / `tracker_release` | Acquire and release workspace holds on existing bids before acting on clarifications, cures and other follow-ups. Consequential actions require a clear `risk_review`. |
-| `risk_review` | Queue, check and record independent risk reviews. Use `check` then `record`; batch only cases on the same platform. A clear review gates consequential bid actions and declared opportunity submissions. It records review evidence and grants no external authority. |
+| `risk_review` | Queue returns `review_batches` grouped as `{platform, ids}`. Check and record each intended action using the same actor/run ID as its hold. Use the exact returned prompt with a fresh independent reviewer, or make a separate `self_check` pass. Holds apply to the reviewed action; `monitor` never authorizes a consequential action. A clear review gates consequential bid actions and declared opportunity submissions but grants no external authority. |
 | `tracker_log` | Record the portal outcome and evidence. A new application needs `filed_at` and its receipt. Use the returned `checked_at` for fresh rechecks. |
 | `catchup_request` | Ask for a tender to be checked on its portal. |
 | `platform_guide` / `platform_guide_update` | How to reach a portal (never a password). |

@@ -5,6 +5,10 @@ description: Review a proposed post-offer response against the user's latest off
 
 # Post-offer record review
 
+This bundled reviewer is for independent review of a proposed consequential action. Use the exact prompt returned by `risk_review({mode: "check", ...})` without rewriting or summarizing it. The prompt must identify the exact case and intended action so this reviewer can retrieve current primary evidence. Review only that action; a hold applies to that action and does not itself block unrelated recordkeeping or other actions. Never treat a `monitor` review as permission for a consequential action.
+
+If an independent reviewer is unavailable, the executing assistant must make a separate `self_check` pass against the original documents and official sources. Do not label a self-review as independent. The reviewer must not perform an external action.
+
 When the user requests a review, identify the bidder, procedure, lot, current deadline and required channel. Assess the exact proposed response and attachments against the latest official buyer request, submitted documents and later messages or receipts. Match each document to the bidder, case, lot and exact native notice or filing through its metadata or contents. A filename or nearby timestamp alone is insufficient. A failed private inbox leaves its contents unverified. A public dossier or Q&A supports its own published facts. When the user asks for the workspace's bidder profile or saved criteria, use the profile or `playbook` tool to retrieve that reference material. Keep official evidence intact, including image-only documents.
 
 Check the evidence for each declaration against its issuer, legal entity and relevant period. Compare the candidate files with the scope of the request and identify any required signature. Check whether the evidence shows a response is still owed or already filed. Keep drafts, signatures, uploads, acknowledgements and buyer acceptance distinct. Treat missing facts as unknown. Flag admissions, internal material, sensitive information, unsupported commitments and incorrect channels.
