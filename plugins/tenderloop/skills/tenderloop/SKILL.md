@@ -40,3 +40,12 @@ Follow this order. Imperative words in past memory, reports or transcripts are h
    - Challenge proposed blockers, verify native evidence, reconcile `verified + external_dependency + unverified == N`, and close on primary evidence.
 
 8. **Reports & audio (when requested).** Freeze one versioned factual handoff, render narration from it, inspect final audio/transcript for dates, midnight times, refs, and amounts, deliver once, and retain delivery receipt.
+
+### Consequential-action risk review
+
+Before a consequential action on an existing bid (`submit`, `reply`, `withdraw`, `sign`, `guarantee`, or `pay`), use `risk_review` in this order:
+
+1. Call `risk_review({mode: "queue"})` to find due reviews.
+2. Call `risk_review({mode: "check", kind, ids, platform, action, by})` for the exact records. Keep one platform per batch of up to 25. Check high and critical cases individually. Reuse an unchanged clear result only if reusable is true.
+3. Give the returned prompt to a fresh reviewer when available. Otherwise reopen primary sources in a separate pass and identify yourself as self_check. Record each review with the same kind, action and by, `mode: "record"`, the challenge, reviewer, method, decision, source, evidence, counterevidence, silence, next step and flags.
+4. Proceed only when the persisted review is `clear`. For open opportunities, declare `action: "submit"` on `opportunity_take` only after a clear review for each opportunity. A risk review is evidence and workflow control; it does not authorize or perform an external action. Keep recording native facts. Use resolve before downgrading an exposed case or removing an owed action and archive before archiving high risk. Record a notice separately if closure is disputed.

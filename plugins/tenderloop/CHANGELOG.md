@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.9
+
+- Adds `risk_review` for queued, checked and recorded independent reviews. Clear reviews gate consequential actions on filed bids and declared opportunity submissions; factual logging remains available.
+- Adds `opportunity_take` action `submit` to declare intent and enforce the review gate before proceeding.
+
+
 ## 0.7.8
 
 - Each desktop agent now gets its own key. The first `open` with a new `owner` returns `owner_key` once; the desktop keeps only its SHA-256 digest, so the key survives restarts but cannot be read back. From then on, that owner's tabs, cookies, assigned-account login fill, close and X11 lease answer 403 unless the request carries the key in `X-TenderLoop-Owner-Key`. A second agent can no longer reuse another agent's owner label or act in its tabs, and `close {all}` or `{duplicates}` skips other keyed owners' tabs. Popups opened by an owned tab (matched by CDP opener) belong to the same owner, and `/agent/tabs` hides other keyed owners' tabs (asking for one by `?owner=` needs its key). Tabs opened without an owner stay shared. On upgrade, saved owner labels that have no key are dropped (their tabs become unowned), so nobody can claim an old label to take over tabs they did not open; a missing-tab error lists only tabs the caller may use.
