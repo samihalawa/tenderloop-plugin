@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.11
+
+- Exposes `keep_hold` in the hosted and packaged `tracker_log` schemas and explains that it preserves only the caller’s operational bid hold.
+- Clarifies that tracker entries are ledger records, pack paths must be proven in the canonical Git repository, and ledger state is not a reader-facing report or portal receipt.
+
 ## 0.7.10
 
 - Groups queued risk review work into `review_batches` by platform and IDs.

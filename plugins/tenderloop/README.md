@@ -1,4 +1,4 @@
-# TenderLoop 0.7.10
+# TenderLoop 0.7.11
 
 TenderLoop gives your assistants one briefing and record for each workspace:
 
