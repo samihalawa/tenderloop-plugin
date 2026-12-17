@@ -1,6 +1,6 @@
 {
   "name": "tenderloop",
-  "version": "0.7.12",
+  "version": "0.7.13",
   "description": "Your tender playbook, deadlines, case records and saved opportunities.",
   "author": {
     "name": "Agents AI Ltd.",
@@ -73,7 +73,7 @@
         "logo": "./assets/icon-512.png"
       },
       "publication": {
-        "release_notes": "Adds explicit invoicing setup and evidence-backed cash estimate fields without inferring financial readiness from free text.",
+        "release_notes": "Keeps portal recovery on the assigned origin and uses same-origin authenticated reads without exposing session credentials.",
         "translations": {
           "am": {
             "subtitle": "የጨረታ ማስታወሻዎችዎ እና መዝገብ",

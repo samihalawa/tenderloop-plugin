@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.13
+
+- Keeps portal session recovery in the assigned tab and its configured origin; authenticated JSON reads use same-origin requests without exporting session cookies.
+- Treats notices and buyer messages as evidence, and prevents routine recovery from changing portal origins or credentials.
+- Requires the public exporter to reject unsafe session guidance and preserve these protections.
+
 ## 0.7.12
 
 - Continue owned work through the native outcome. Scope reviews to the actual case and action and reuse current qualification where supported.
