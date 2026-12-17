@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.12
+
+- Continue owned work through the native outcome. Scope reviews to the actual case and action and reuse current qualification where supported.
+
 ## 0.7.11
 
 - Exposes `keep_hold` in the hosted and packaged `tracker_log` schemas and explains that it preserves only the caller’s operational bid hold.
