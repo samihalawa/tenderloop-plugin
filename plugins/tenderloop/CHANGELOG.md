@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.16
+
+- Reads every bidder detail from the workspace profile and playbook, with no bidder-specific values in the skill.
+- Completes blocked screens and missing facts as agent work. Only a real payment or guarantee, physical presence or an expressly withheld signature goes to the owner.
+- Follows the workspace playbook's credential rules for access recovery.
+- Runs discovery and filing as one two-phase batch; `risk_review` is advisory.
+
 ## 0.7.13
 
 - Keeps portal session recovery in the assigned tab and its configured origin; authenticated JSON reads use same-origin requests without exporting session cookies.
